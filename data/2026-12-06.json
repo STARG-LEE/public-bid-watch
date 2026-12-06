@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-06T13:12:15+09:00",
+  "date": "2026-12-06",
+  "count": 1,
+  "items": [
+    {
+      "bidNtceNo": "R26BK01881630",
+      "bidNtceOrd": "000",
+      "bidNtceNm": "2027년 KBO Next-Level Training Camp",
+      "ntceInsttNm": "(사)한국야구위원회",
+      "ntceInsttCd": "Z030260",
+      "dminsttNm": "(사)한국야구위원회",
+      "dminsttCd": "Z030260",
+      "bidMethdNm": "직찰",
+      "cntrctCnclsMthdNm": "일반경쟁",
+      "ntceKindNm": "등록공고",
+      "bsnsDivNm": "",
+      "srvceDivNm": "일반용역",
+      "ppswGnrlSrvceYn": "N",
+      "bidNtceDt": "2026-12-05 14:49:53",
+      "bidBeginDt": "",
+      "bidClseDt": "",
+      "opengDt": "2026-12-16 15:00:00",
+      "asignBdgtAmt": "1406800000",
+      "presmptPrce": "1278909091",
+      "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881630&bidPbancOrd=000",
+      "ntceInsttOfclNm": "안현준",
+      "ntceInsttOfclTelNo": "",
+      "sucsfbidMthdNm": "협상에의한계약-협상에 의한 낙찰자 결정"
+    }
+  ]
+}
