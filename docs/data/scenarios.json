@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:58:41+09:00",
+  "generated_at": "2026-12-10T20:35:54+09:00",
   "default_slug": "ai-finance",
   "scenarios": [
     {
@@ -23,31 +23,30 @@
         "연금"
       ],
       "stats": {
-        "open": 495,
-        "closing_soon": 112,
-        "closed": 916,
-        "total": 1523,
+        "open": 511,
+        "closing_soon": 115,
+        "closed": 931,
+        "total": 1557,
         "by_source": {
           "closing_soon": {
-            "g2b": 99,
-            "nrf": 2,
-            "bizinfo": 11
+            "bizinfo": 11,
+            "g2b": 104
           },
           "open": {
-            "g2b": 252,
-            "bizinfo": 217,
+            "bizinfo": 220,
+            "g2b": 265,
             "nrf": 1,
             "iitp": 25
           },
           "closed": {
-            "g2b": 719,
-            "bizinfo": 192,
-            "iris": 4,
-            "nrf": 1
+            "nrf": 3,
+            "g2b": 733,
+            "bizinfo": 191,
+            "iris": 4
           },
           "total": {
-            "g2b": 1070,
-            "bizinfo": 420,
+            "g2b": 1102,
+            "bizinfo": 422,
             "iris": 4,
             "nrf": 4,
             "iitp": 25
